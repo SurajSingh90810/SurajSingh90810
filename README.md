@@ -28,5 +28,5 @@ I used [Promise.all](https://github.com/SurajSingh90810/NextJs_Tutorial/blob/mai
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./calendar.svg">
-  <img src="./calendar.gif" width="100%" alt="114 GitHub contributions on 39 active days from 21 December 2025 to 23 December 2026. A green trail follows the active days.">
+  <img src="./calendar.gif" width="100%" alt="Snapshot of 114 GitHub contributions on 39 active days from 21 December 2025 to 22 December 2026. A green trail follows the active days.">
 </picture>
